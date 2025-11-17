@@ -1,0 +1,18 @@
+[project]
+name = "coven"
+version = "0.1.0"
+description = "experimental analytical covariance for multiple tracer populations"
+readme = "README.md"
+authors = [
+    { name = "zhaoruiyang98", email = "zhaoruiyang19@mails.ucas.edu.cn" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "mpi4py>=4.1.1",
+    "numpy>=1.26.4",
+    "scipy>=1.15.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.9,<0.10.0"]
+build-backend = "uv_build"
