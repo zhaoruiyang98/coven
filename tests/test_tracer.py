@@ -2,7 +2,7 @@ import pytest
 from pytest import approx
 
 from coven.footprint import Footprint
-from coven.tracer import Tracer
+from coven.tracer import GalaxyDensity
 
 
 class MockFootprint(Footprint):
@@ -10,10 +10,10 @@ class MockFootprint(Footprint):
         return 1e3**3 / ndata
 
 
-def test_tracer_init():
+def test_galaxy_density_init():
     footprint = MockFootprint()
     ndata = 1000
-    tracer = Tracer(name="LRG", index="L", footprint=footprint, ndata=ndata)
+    tracer = GalaxyDensity(name="LRG", index="L", footprint=footprint, ndata=ndata)
 
     assert tracer.name == "LRG"
     assert tracer.index == "L"
@@ -22,4 +22,4 @@ def test_tracer_init():
     assert tracer.nd == approx(1 / tracer.shotnoise)
 
     with pytest.raises(ValueError):
-        Tracer(name="ELG", index="EL", footprint=footprint)
+        GalaxyDensity(name="ELG", index="EL", footprint=footprint)

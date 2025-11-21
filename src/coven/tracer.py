@@ -4,7 +4,7 @@ from typing import Any
 from coven.footprint import Footprint
 
 
-class Tracer:
+class GalaxyDensity:
     def __init__(
         self, name: str, index: str, footprint: Footprint, ndata: int | None = None, shotnoise: float | None = None
     ):
