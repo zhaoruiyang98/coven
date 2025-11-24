@@ -11,6 +11,7 @@ dependencies = [
     "mpi4py>=4.1.1",
     "numpy>=1.26.4",
     "scipy>=1.15.3",
+    "lsstypes>=1.0.0",
 ]
 
 [build-system]
@@ -21,3 +22,6 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.0.1",
 ]
+
+[tool.uv.sources]
+pypower = { git = "https://github.com/adematti/lsstypes" }
