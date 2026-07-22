@@ -24,4 +24,4 @@ dev = [
 ]
 
 [tool.uv.sources]
-pypower = { git = "https://github.com/adematti/lsstypes" }
+lsstypes = { git = "https://github.com/adematti/lsstypes" }
